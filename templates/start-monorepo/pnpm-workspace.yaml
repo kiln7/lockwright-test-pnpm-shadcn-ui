@@ -7,3 +7,5 @@ allowBuilds:
   lightningcss: true
   unrs-resolver: true
   msw: false
+overrides:
+  'seroval@>=1.0.0 <1.6.11': '^1.6.11' # lockwright: GHSA-9wx9-5pv9-3349, GHSA-f86p-h4j2-7qgj

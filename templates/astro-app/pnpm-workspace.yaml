@@ -4,3 +4,5 @@ allowBuilds:
   esbuild: true
   sharp: true
   msw: false
+overrides:
+  'minimatch@>=10.0.0 <11.0.0': '^11.0.8' # lockwright: GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249

@@ -91,7 +91,8 @@
   "pnpm": {
     "overrides": {
       "@types/react": "19.2.2",
-      "@types/react-dom": "19.2.2"
+      "@types/react-dom": "19.2.2",
+      "vite@>=7.0.0 <7.3.8": "^7.3.8"
     },
     "packageExtensions": {
       "@hookform/resolvers": {
@@ -99,6 +100,11 @@
           "zod": "^3.25 || ^4"
         }
       }
+    }
+  },
+  "//lockwright": {
+    "pnpm.overrides": {
+      "vite@>=7.0.0 <7.3.8": "lockwright: GHSA-p4f5-76q4-ffq7"
     }
   }
 }

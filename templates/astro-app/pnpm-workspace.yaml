@@ -4,3 +4,5 @@ allowBuilds:
   esbuild: true
   sharp: true
   msw: false
+overrides:
+  'domutils@>=3.0.0 <4.0.0': '^4.1.0' # lockwright: GHSA-42h4-gpjh-8xhf, GHSA-5pwf-qwq7-cwxj, GHSA-67qx-9g9r-35qr, GHSA-f3vc-4w2g-4762, GHSA-pvqx-4ghw-x6gp, GHSA-qx47-vpjg-465w

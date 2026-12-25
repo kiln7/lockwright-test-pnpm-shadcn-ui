@@ -5,3 +5,5 @@ packages:
 allowBuilds:
   esbuild: true
   msw: false
+overrides:
+  'semver@>=6.0.0 <6.3.2': '^6.3.2' # lockwright: GHSA-rfgr-cjwv-66j6

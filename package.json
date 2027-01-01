@@ -91,7 +91,9 @@
   "pnpm": {
     "overrides": {
       "@types/react": "19.2.2",
-      "@types/react-dom": "19.2.2"
+      "@types/react-dom": "19.2.2",
+      "@ai-sdk/provider-utils@5.0.0-canary.48": "^5.0.1",
+      "@ai-sdk/provider-utils@5.0.0-canary.44": "^5.0.1"
     },
     "packageExtensions": {
       "@hookform/resolvers": {
@@ -99,6 +101,12 @@
           "zod": "^3.25 || ^4"
         }
       }
+    }
+  },
+  "//lockwright": {
+    "pnpm.overrides": {
+      "@ai-sdk/provider-utils@5.0.0-canary.48": "lockwright: GHSA-866g-f22w-33x8",
+      "@ai-sdk/provider-utils@5.0.0-canary.44": "lockwright: GHSA-866g-f22w-33x8"
     }
   }
 }
